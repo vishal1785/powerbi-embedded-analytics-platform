@@ -1,1 +1,2 @@
-# powerbi-embedded-analytics-platform
+# Power BI Embedded Analytics Platform
+Example backend for generating embed tokens.
